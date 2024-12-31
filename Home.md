@@ -26,6 +26,7 @@ The backend is developed with express. It ends with a REST API.
 - Create the backend folder
 - Create server.js in the backend folder
 ´´´
+
 import express from 'express';
 
 const port = 3000;
