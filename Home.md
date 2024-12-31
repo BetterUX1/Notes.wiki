@@ -4,6 +4,7 @@ The whole site is one project in vs code
 # The project
 1 - Create the root folder
 2 - Open folder from vs code
+3 - Init npm
 
 ## Tools
 - Git
@@ -25,6 +26,8 @@ The backend is developed with express. It ends with a REST API.
 
 - Create the backend folder
 - Create server.js in the backend folder
+- Init node
+
 ´´´
 
 import express from 'express';
@@ -41,3 +44,4 @@ app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
 }); 
 ´´´
+[ ] - npm install express
