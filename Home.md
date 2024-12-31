@@ -28,7 +28,7 @@ The backend is developed with express. It ends with a REST API.
 - Create server.js in the backend folder
 - Init node
 
-´´´
+```js
 
 import express from 'express';
 
@@ -43,5 +43,7 @@ app.get('/', (req,res) => {
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
 }); 
-´´´
+```
+
+
 [ ] - npm install express
